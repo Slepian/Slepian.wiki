@@ -8,15 +8,13 @@ To install the software, clone this repository and then run
  
 The setup script requires [wget](https://www.gnu.org/software/wget/) and [git](https://git-scm.com/) to be installed. Alternatively you can download and organize the files yourself following the description in the setup.sh file. 
 
+To set the paths etc within Matlab you can use the initialize m-file:
+
+initialize.m
+
 I also prepared a demo file for some of the vector Slepian functions and to give you an idea where to start:
 
 vectordemos.m
-
-To set the paths etc within Matlab you can use the initialize m-file:
-
-I also prepared a demo file for some of the vector Slepian functions and to give you an idea where to start:
-
-initialize.m
 
 Some of the data files can be found on the website
 
