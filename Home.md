@@ -1,6 +1,6 @@
 ###Welcome to the VectorSlepian wiki!
 
-This repository contains installation and demo files for the vector Slepian software including all prerequisites from slepian_alpha, etc, 
+This repository contains installation and demo files for the vector Slepian software to install all prerequisites from the repository slepian_alpha, etc, 
 
 To install the software, clone this repository and then run
 
