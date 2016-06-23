@@ -101,7 +101,7 @@ etc.
 If some of the demos run into problems you may be missing the Mapping Toolbox or other Matlab toolboxes. You can either purchase them from MathWorks or try out Octave (see above).
 
 
-###Keeping the software updated
+##Keeping the software updated
 This repository and all the slepian_alpha etc repositories are regularly updated. To keep your software up to date I included the scripts
 
 `update_all.sh` for Linux/Mac/Unix
