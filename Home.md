@@ -54,10 +54,10 @@ If some of the demos run into problems you may be missing the Mapping Toolbox or
 ##Installation instructions for Mac/Linux/Unix
 To be able to use the installation scripts setup.sh and, in case you are using Octave, the Octave prep script prep_octave.sh, you will need to have the following two programs installed:
 
-Git:
+**Git:**
 https://git-scm.com/
 
-curl:
+**curl:**
 For Mac: It should already be installed. If not, you can get it from package managers such as [MacPorts](https://www.macports.org/), [Homebrew](http://brew.sh/), etc.
 For Linux: If it's not already installed you can use a package manager such as apt-get.
 
