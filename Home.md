@@ -57,9 +57,9 @@ To be able to use the installation scripts setup.sh and, in case you are using O
 Git:
 https://git-scm.com/
 
-wget:
-For Linux: It's usually already installed. If not, you can use a package manager such as apt-get.
-For Mac: You can get it from package managers such as [MacPorts](https://www.macports.org/), [Homebrew](http://brew.sh/), etc. Or you can replace the wget command in the scripts with Mac's native curl command.
+curl:
+For Mac: It should already be installed. If not, you can get it from package managers such as [MacPorts](https://www.macports.org/), [Homebrew](http://brew.sh/), etc.
+For Linux: If it's not already installed you can use a package manager such as apt-get.
 
 Once they are installed, open a Terminal window, switch to the folder in which you would like to install the Vector Slepian software, and run
 
