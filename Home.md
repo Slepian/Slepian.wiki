@@ -1,6 +1,9 @@
 #Welcome to the Slepian wiki!
 
-This repository contains installation and demo files for the Slepian software to install all prerequisites from the repository slepian_alpha, etc, 
+This repository contains installation and demo files for the Slepian software to install all prerequisites from the repository slepian_alpha, etc.
+
+There is also a folder containing introductory texts: [edu]()
+ 
 
 ##Installation instructions for Windows
 To be able to use the installation scripts setup_windows.bat and, in case you are using Octave, the Octave prep script prep_octave.bat, you will need to have the following two programs installed:
