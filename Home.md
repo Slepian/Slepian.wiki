@@ -3,7 +3,7 @@
 This repository contains installation and demo files for the Slepian software to install all prerequisites from the repository slepian_alpha, etc.
 
 There is also a folder containing introductory texts: [edu](https://github.com/AlainPlattner/Slepian/tree/master/edu).
-Check out for example the [tutorial to spherical harmonics](https://github.com/AlainPlattner/Slepian/tree/master/edu/SphericalHarmonics/SphericalHarmonics_tut.pdf) 
+Check out for example the [tutorial to spherical harmonics](https://github.com/AlainPlattner/Slepian/tree/master/edu/SphericalHarmonics/SphericalHarmonics_tut.pdf). 
  
 
 ##Installation instructions for Windows
