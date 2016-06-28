@@ -5,7 +5,7 @@ This repository contains installation and demo files for the Slepian software to
 The software runs on [Matlab](http://www.mathworks.com/products/matlab/) and [Octave](https://www.gnu.org/software/octave/), which you can obtain for free from https://www.gnu.org/software/octave/download.html 
 
 There is also a folder containing introductory texts: [edu](https://github.com/AlainPlattner/Slepian/tree/master/edu).
-Check out for example the [tutorial to spherical harmonics](https://github.com/AlainPlattner/Slepian/tree/master/edu/SphericalHarmonics/SphericalHarmonics_tut.pdf). 
+Check out for example the [tutorial to spherical harmonics](https://github.com/AlainPlattner/Slepian/tree/master/edu/Ch_01_SphericalHarmonics/Ch_01_SphericalHarmonics_tut.pdf). 
  
 
 ##Installation instructions for Windows
