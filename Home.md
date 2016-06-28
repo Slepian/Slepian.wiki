@@ -19,6 +19,16 @@ Once they are installed, open a Command Prompt window, switch to the folder in w
 
 `git clone https://github.com/AlainPlattner/Slepian.git`
 
+Once the repository is cloned, switch to it
+
+`cd Slepian`
+
+and run the setup script
+
+`setup_windows.bat`
+
+This will set up the folder structure and download some additional data files. Continue below depending on if you are using Octave or Matlab.
+
 #### Running under Octave
 To run the software in Octave, which you can obtain [here](https://www.gnu.org/software/octave/) for free, 
 you will need to run
@@ -68,6 +78,16 @@ For Linux: If it's not already installed you can use a package manager such as a
 Once they are installed, open a Terminal window, switch to the folder in which you would like to install the Slepian software, and run
 
 `git clone https://github.com/AlainPlattner/Slepian.git`
+
+Once the repository is cloned, switch to it
+
+`cd Slepian`
+
+and run the setup script
+
+`./setup.sh`
+
+This will set up the folder structure and download some additional data files. Continue below depending on if you are using Octave or Matlab.
 
 #### Running under Octave
 To run the software in Octave, which you can obtain [here](https://www.gnu.org/software/octave/) for free, 
