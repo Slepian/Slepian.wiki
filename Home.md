@@ -41,9 +41,18 @@ before starting Octave.
 
 After starting Octave, switch into the Slepian folder and run in Octave
 
+`setup_octave_pkg`
+
+This will only be necessary the first time you use this software. 
+
+**There may be error messages or warnings during package installation.**
+**This does not mean that the software will not run. It may just mean that a specific package failed to install.**
+The software should still work and you can continue with the next steps. Some special functions such as export to GMT may not work but this can be fixed at a later time (install NetCDF and run `setup_octave_pkg` again).
+
+Then, after the necessary packages are installed (or skipped with error messages), run
+
 `initialize_octave`
 
-This may install some additional Octave packages required to run the software. 
 You will need to run `initialize_octave` every time you start Octave but it will only install the packages once, so it will be much faster the next time you run it.
 
 After that you are ready to go. Try out 
@@ -95,15 +104,24 @@ This will set up the folder structure and download some additional data files. C
 To run the software in Octave, which you can obtain [here](https://www.gnu.org/software/octave/) for free, 
 you will need to run
 
-`prep_octave.sh`
+`./prep_octave.sh`
 
 before starting Octave.
 
 After starting Octave, switch into the Slepian folder and run in Octave
 
+`setup_octave_pkg`
+
+This will only be necessary the first time you use this software. 
+
+**There may be error messages or warnings during package installation.**
+**This does not mean that the software will not run. It may just mean that a specific package failed to install.**
+The software should still work and you can continue with the next steps. Some special functions such as export to GMT may not work but this can be fixed at a later time (install NetCDF and run `setup_octave_pkg` again).
+
+Then, after the necessary packages are installed (or skipped with error messages), run
+
 `initialize_octave`
 
-This may install some additional Octave packages required to run the software. 
 You will need to run `initialize_octave` every time you start Octave but it will only install the packages once, so it will be much faster the next time you run it.
 
 After that you are ready to go. Try out 
@@ -130,7 +148,7 @@ If some of the demos run into problems you may be missing the Mapping Toolbox or
 ##Keeping the software updated
 This repository and all the slepian_alpha etc repositories are regularly updated. To keep your software up to date I included the scripts
 
-`update_all.sh` 
+`./update_all.sh` 
 
 for Linux/Mac/Unix
 
