@@ -54,6 +54,12 @@ or
 
 etc.
 
+If the figures look weird, close all figures, run
+
+`graphics_toolkit('gnuplot')`
+
+and try again.
+
 ## Running in Matlab
 After starting Matlab, switch into the Slepian folder and run in Matlab
 
